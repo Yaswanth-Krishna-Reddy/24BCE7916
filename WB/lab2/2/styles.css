@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Centers the form div in the middle of the page */
+  .page-wrapper {
+    min-height: 100vh;
+    background-color: #466c7a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+  }
+  
+  .signup-form {
+    width: 100%;
+    max-width: 650px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Header Styling */
+  .form-header {
+    background-color: #eff0f1;
+    border-bottom: 1px solid #cccccc;
+    padding: 20px 0;
+  }
+  
+  .form-header h1 {
+    font-size: 26px;
+    text-align: center;
+    color: #666666;
+    font-weight: 600;
+  }
+  
+  /* Body Styling */
+  .form-body {
+    padding: 20px 35px;
+    color: #666666;
+  }
+  
+  .form-group {
+    margin-bottom: 18px;
+  }
+  
+  .horizontal-group {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .horizontal-group .left,
+  .horizontal-group .right {
+    flex: 1;
+  }
+  
+  .label-title {
+    display: block;
+    color: #1e88e5;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  
+  .form-input {
+    font-size: 15px;
+    height: 36px;
+    width: 100%;
+    padding: 0 10px;
+    color: #333333;
+    border: 1px solid #d6d6d6;
+    border-radius: 4px;
+    background: #ffffff;
+    outline: none;
+  }
+  
+  .form-input::placeholder {
+    color: #cccccc;
+  }
+  
+  .form-input:focus {
+    border-color: #1e88e5;
+  }
+  
+  textarea.form-input {
+    height: auto;
+    padding: 10px;
+    resize: vertical;
+  }
+  
+  /* Radio Buttons & Checkboxes */
+  .input-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 4px;
+  }
+  
+  .input-group label {
+    font-size: 14px;
+    color: #555555;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+  }
+  
+  /* Income Slider & Badge */
+  .range-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 36px;
+  }
+  
+  .range-wrapper input[type="range"] {
+    flex: 1;
+    cursor: pointer;
+  }
+  
+  #range-label {
+    background-color: #1e88e5;
+    color: #ffffff;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 45px;
+    text-align: center;
+  }
+  
+  /* File Upload */
+  .file-input {
+    font-size: 14px;
+    color: #555555;
+    padding-top: 4px;
+  }
+  
+  /* Footer & Create Button */
+  .form-footer {
+    background-color: #eff0f1;
+    border-top: 1px solid #cccccc;
+    padding: 15px 35px;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  .btn {
+    padding: 10px 25px;
+    background-color: #1e88e593;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  .btn:hover {
+    background-color: #1e88e5;
+  }
+  
+  /* Responsive adjustment for small screens */
+  @media (max-width: 600px) {
+    .horizontal-group {
+      flex-direction: column;
+      gap: 0;
+    }
+  }
+  
